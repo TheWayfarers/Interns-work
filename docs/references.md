@@ -167,6 +167,20 @@ If a link ever stops working, search the same title on the channel's YouTube pag
 
 ---
 
+## PostgreSQL & full-stack track
+
+| Resource | Link | Use for |
+|----------|------|---------|
+| PostgreSQL downloads | https://www.postgresql.org/download/ | Install Postgres |
+| PostgreSQL JOIN tutorial | https://www.postgresql.org/docs/current/tutorial-join.html | FK joins for nested data |
+| node-postgres (`pg`) | https://node-postgres.com/ | Connect Node to Postgres |
+| Full Stack Open — Part 13 | https://fullstackopen.com/en/part13 | Relational DBs with Node |
+| JWT introduction | https://jwt.io/introduction | Auth tokens |
+| bcrypt (npm) | https://www.npmjs.com/package/bcrypt | Hash passwords |
+| Example schema (categories + posts) | [interns/_example/tasks/07-be-postgres-posts/](../interns/_example/tasks/07-be-postgres-posts/) | Sample SQL for Task 07 |
+
+---
+
 ## Tools & setup
 
 | Resource | Link | Use for |

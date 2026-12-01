@@ -85,6 +85,22 @@ Topics to cover, in order. Follow `practices/` for exact tasks. **No fixed timel
 
 ---
 
+## 6. Full-stack track (Postgres + associations)
+
+**Focus:** Multi-level tables, JOINs, nested API data, JWT, then a real E2E app.
+
+| # | Project | Outcome |
+|---|---------|---------|
+| 07 | Postgres linked tables | Categories ↔ posts, FK, JOINs |
+| 08 | API logic & associations | Users, comments, tags M:N, JWT, ownership |
+| 09 | Full-stack E2E | React + nested UI + TEST.md |
+
+→ [Full-stack track](../tasks/README.md#full-stack-track-postgres--associations)
+
+**Learn:** [Postgres & auth links](references.md#postgresql--full-stack-track)
+
+---
+
 ## Daily habit
 
 Whenever you work:
@@ -102,7 +118,7 @@ Whenever you work:
 ## References
 
 - Examples: `interns/_example/`
-- **Mini-projects:** [tasks/](../tasks/)
+- **Mini-projects & full-stack track:** [tasks/](../tasks/)
 - **Learn & reference links:** [references.md](references.md) — includes [Full Stack Open](https://fullstackopen.com/en/)
 - Git commands: [git-cheatsheet.md](git-cheatsheet.md)
 - Workflow: [CONTRIBUTING.md](../CONTRIBUTING.md)

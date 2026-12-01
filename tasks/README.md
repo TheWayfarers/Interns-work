@@ -37,16 +37,45 @@ Task 04 (vanilla fetch)
 
 ---
 
+## Full-stack track (Postgres + associations)
+
+Standalone track — **database, nested tables, auth, then a full app**. Do **07 → 08 → 09** in order.
+
+| # | Task | Focus |
+|---|------|--------|
+| 07 | [Postgres linked tables](07-be-postgres-posts/) | Categories + posts FK, JOINs, nested category JSON |
+| 08 | [API logic & associations](08-be-api-logic/) | Users, comments, tags (M:N), JWT, ownership |
+| 09 | [Full-stack E2E](09-fullstack-posts/) | React UI for nested data + TEST.md checklist |
+
+```
+07 Postgres (categories ↔ posts)
+        │
+        ▼
+08 Nested API (users, comments, tags) + JWT
+        │
+        ▼
+09 React + API + Postgres (E2E tests)
+```
+
+Work folders:
+
+```
+interns/<your-name>/tasks/07-be-postgres-posts/
+interns/<your-name>/tasks/08-be-api-logic/
+interns/<your-name>/tasks/09-fullstack-posts/
+```
+
+---
+
 ## Where to put your work
 
 ```
-interns/<your-name>/tasks/05-fe-react-posts/
-interns/<your-name>/tasks/06-be-express-api/
+interns/<your-name>/tasks/<task-folder-name>/
 ```
 
 Only edit **your own** folder under `interns/<your-name>/`.
 
-For React/Node projects: commit source + `package.json`, **never** commit `node_modules/`.
+For React/Node projects: commit source + `package.json`, **never** commit `node_modules/` or `.env`.
 
 ---
 
@@ -82,4 +111,5 @@ See [CONTRIBUTING.md](../CONTRIBUTING.md).
 - Examples: [interns/_example/](../interns/_example/)
 
 Vanilla tasks: open `index.html` in the browser (Live Server for Task 04 live API).  
-FE: `npm run dev`. BE: `npm run dev` on port **3001**.
+FE: `npm run dev`. BE: `npm run dev` on port **3001**.  
+Full-stack track: Postgres on **5432**, API **3001**, React **5173**.

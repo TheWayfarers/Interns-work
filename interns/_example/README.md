@@ -58,12 +58,13 @@ interns/your-name/
 | `web-js/node-basics/hello.js` | Node script — run with `node hello.js` |
 | `tasks/01-expense-tracker/` | Mini-project layout — `index.html`, `style.css`, `script.js` |
 | `tasks/04-posts-feed/mock-api.js` | Example mock API with delay |
+| `tasks/07-be-postgres-posts/schema.sql` | Categories + posts FK sample |
 
-## Mini-project tasks
+## Mini-project & full-stack tasks
 
-Full project specs live in [tasks/](../../tasks/). Work goes in `interns/<your-name>/tasks/04-posts-feed/` (same folder name as the task).
+Specs live in [tasks/](../../tasks/). Put your work under `interns/<your-name>/tasks/<task-folder>/`.
 
-See [Task 04 spec](../../tasks/04-posts-feed/) for fetch + mock API requirements. Build your own version — do not copy from others.
+**Full-stack track (07–09):** Postgres associations → nested API + JWT → React E2E. See [Task 07](../../tasks/07-be-postgres-posts/) and the [example schema](tasks/07-be-postgres-posts/).
 
 ## How to run JS examples
 

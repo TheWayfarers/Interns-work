@@ -9,6 +9,7 @@ Work through topics **in order**. Each module has **what to learn** and **tasks*
 | [Mini-projects](../tasks/) | Tasks 01–04 (vanilla web) | After basics |
 | [FE — React Posts](../tasks/05-fe-react-posts/) | React, fetch, components | After Task 04 |
 | [BE — Express API](../tasks/06-be-express-api/) | Express REST CRUD | After Task 04 |
+| [Full-stack track](../tasks/README.md#full-stack-track-postgres--associations) | Postgres associations, JWT, E2E app | Tasks 07–09 |
 
 ## How to use each module
 
